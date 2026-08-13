@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "634056903337",
+    "firebase_url": "https://airy-legacy-306803-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "airy-legacy-306803",
+    "storage_bucket": "airy-legacy-306803.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:634056903337:android:eeb148b0ca83cc603637b8",
+        "android_client_info": {
+          "package_name": "com.mp.manadopost.intern"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "634056903337-mbut8hen9e6ifsgst4oefo58fqusk134.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mp.manadopost.intern",
+            "certificate_hash": "62b8ac03a238c65cfb568c6cc8b3d812fae083d5"
+          }
+        },
+        {
+          "client_id": "634056903337-cdgb9umgd2g4std6bk9bb5qio40c5jf6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtRNQCWGJH7rBYPv_BQhoTTIILgTwA9AQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "634056903337-cdgb9umgd2g4std6bk9bb5qio40c5jf6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

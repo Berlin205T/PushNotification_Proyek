@@ -1,0 +1,11 @@
+diff --git a/android/build.gradle b/android/build.gradle
+index c3fa67ee00908d63704ca76664b358d117f220ef..01d3b2f9082b8faf82ffc63d8beb5e0c82dba5ad 100644
+--- a/android/build.gradle
++++ b/android/build.gradle
+@@ -138,5 +138,5 @@ dependencies {
+   implementation "com.facebook.react:react-native:+"
+   // From node_modules
+ 
+-  implementation 'com.github.Dimezis:BlurView:version-2.0.3'
++  implementation 'com.github.Dimezis:BlurView:version-2.0.4'
+ }

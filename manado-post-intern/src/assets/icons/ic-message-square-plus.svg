@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+  <path fill-rule="evenodd" d="
+    M18 3a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-4.724l-4.762 2.857a1 1 0 0 1 -1.514 -.857v-2h-1a4 4 0 0 1 -4 -4v-8a4 4 0 0 1 4 -4h12
+    Z
+
+    M13 7.5v2.75h3a0.75 0.75 0 0 1 0 1.5h-3v2.75a0.75 0.75 0 0 1 -1.5 0v-2.75h-3a0.75 0.75 0 0 1 0 -1.5h3v-2.75a0.75 0.75 0 0 1 1.5 0Z
+  " />
+</svg>

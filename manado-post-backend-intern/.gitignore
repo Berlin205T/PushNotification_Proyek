@@ -1,0 +1,69 @@
+#===================================================
+#hiraukan dependencies deng folder build
+#===================================================
+
+#dependencies
+node_modules/
+#folder build
+dist/
+#kemungkinan muncul kalo sementara development
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+#===================================================
+#environment vars
+#===================================================
+.env
+
+#===================================================
+#file dari OS
+#===================================================
+
+#ak jg mw mekbuk
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+#wondows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+#===================================================
+#file dari code editor
+#===================================================
+
+#vscode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+#jetbrains
+.idea/
+
+#sublime
+*.sublime-project
+*.sublime-workspace
+
+#===================================================
+#laeng-laeng
+#===================================================
+
+#code coverage
+coverage/
+.nyc_output/
+
+#file-file sensitif pas ba develop
+devKeys/
+
+#file-file sensitif pas ini repo di pull ke server
+prodKeys/
